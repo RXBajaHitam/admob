@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "hwid": "1JT-A1B2-C3D4-E5F6-7890",
+      "name": "Owner / Admin",
+      "expires": "lifetime",
+      "active": true
+    },
+    {
+      "hwid": "1JT-9988-7766-5544-3322",
+      "name": "Member Budi",
+      "expires": "2027-01-31",
+      "active": true
+    }
+  ]
+}
